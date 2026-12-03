@@ -7,15 +7,15 @@ const posts = (await getCollection('blog', ({data}) => !data.draft && data.pubDa
   .sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
 const base = import.meta.env.BASE_URL;
 ---
-<BaseLayout title="검색" description="살림생활노트의 글을 제목, 설명, 태그와 카테고리로 검색합니다." indexable={false}>
+<BaseLayout title="검색" description="생활앱노트의 글을 제목, 설명, 태그와 카테고리로 검색합니다." indexable={false}>
   <section class="search-page">
     <div class="container search-shell">
       <div class="eyebrow">Search</div>
-      <h1>글 검색</h1>
-      <p class="search-intro">제목, 설명, 카테고리 또는 태그를 입력하세요.</p>
+      <h1>앱 활용 글 검색</h1>
+      <p class="search-intro">앱 이름, 필요한 기능 또는 활용 상황으로 검색하세요.</p>
       <label class="search-box">
         <span class="sr-only">검색어</span>
-        <input id="postSearch" type="search" inputmode="search" placeholder="예: 냉장고 냄새, 옷장 습기, 세탁, 수납" autocomplete="off" />
+        <input id="postSearch" type="search" inputmode="search" placeholder="예: 클립노리, 보관함, 가족 영상, 재생목록" autocomplete="off" />
       </label>
       <p id="searchCount" class="search-count">전체 {posts.length}개의 글</p>
 
@@ -31,7 +31,7 @@ const base = import.meta.env.BASE_URL;
           </article>
         ))}
       </div>
-      <p id="searchEmpty" class="search-empty" hidden>검색 결과가 없습니다. 다른 단어로 검색해 보세요.</p>
+      <p id="searchEmpty" class="search-empty" hidden>아직 일치하는 글이 없습니다. 앱 이름이나 다른 기능으로 검색해 보세요.</p>
     </div>
   </section>
 

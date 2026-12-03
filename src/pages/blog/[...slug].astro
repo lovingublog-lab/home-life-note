@@ -28,17 +28,19 @@ const related=allPosts
 ---
 <BaseLayout title={d.title} description={d.description} image={d.image} imageAlt={d.imageAlt} article={true} publishedTime={d.pubDate.toISOString()} modifiedTime={d.updatedDate?.toISOString()}>
   <div class="article-wrap"><article class="article">
-    <nav class="breadcrumbs" aria-label="현재 위치"><a href={base}>홈</a><span aria-hidden="true">›</span><a href={`${base}articles/`}>전체 글</a><span aria-hidden="true">›</span><span aria-current="page">{d.title}</span></nav>
+    <nav class="breadcrumbs" aria-label="현재 위치"><a href={base}>홈</a><span aria-hidden="true">›</span><a href={`${base}articles/`}>앱 활용 글</a><span aria-hidden="true">›</span><span aria-current="page">{d.title}</span></nav>
     <div class="article-kicker">{d.category}</div>
     <h1>{d.title}</h1>
     <p class="lead">{d.description}</p>
+    <aside class="developer-disclosure" aria-label="개발자 소개 안내"><strong>개발자 작성 안내</strong><p>{d.disclosure}</p></aside>
     <div class="article-meta">
       <span>발행 <time datetime={d.pubDate.toISOString()}>{publishedDate}</time></span>
       {d.updatedDate&&<span>수정 <time datetime={d.updatedDate.toISOString()}>{updatedDate}</time></span>}
       {d.tags?.length>0&&<span class="article-meta-tags">{d.tags.slice(0,3).join(' · ')}</span>}
     </div>
+    <dl class="app-facts"><div><dt>앱</dt><dd>{d.appName}</dd></div><div><dt>정보 확인일</dt><dd><time datetime={d.sourceCheckedAt.toISOString()}>{formatDate(d.sourceCheckedAt)}</time></dd></div>{d.appVersion && <div><dt>확인한 버전</dt><dd>{d.appVersion}</dd></div>}<div><dt>설치·구매</dt><dd><a href={d.appStoreUrl} target="_blank" rel="noopener noreferrer">공식 스토어에서 확인</a></dd></div></dl>
     {d.image&&<div class="article-hero"><img src={d.image} alt={d.imageAlt||d.title} width="1200" height="675" loading="eager" fetchpriority="high" decoding="async"/></div>}
     <Content/>
-    {related.length>0&&<section class="related-section" aria-labelledby="related-heading"><div class="related-head"><div><div class="related-eyebrow">Related</div><h2 id="related-heading">같이 읽으면 좋은 글</h2></div><a href={`${base}articles/`}>전체 글 보기 →</a></div><div class="related-grid">{related.map(({post:item})=><a class="related-card" href={`${base}blog/${item.slug}/`}>{item.data.image&&<img src={item.data.image} alt={item.data.imageAlt||item.data.title} width="1200" height="675" loading="lazy" decoding="async"/>}<span>{item.data.category}</span><strong>{item.data.title}</strong><p>{item.data.description}</p></a>)}</div></section>}
+    {related.length>0&&<section class="related-section" aria-labelledby="related-heading"><div class="related-head"><div><div class="related-eyebrow">Related</div><h2 id="related-heading">같이 읽으면 좋은 글</h2></div><a href={`${base}articles/`}>앱 활용 글 보기 →</a></div><div class="related-grid">{related.map(({post:item})=><a class="related-card" href={`${base}blog/${item.slug}/`}>{item.data.image&&<img src={item.data.image} alt={item.data.imageAlt||item.data.title} width="1200" height="675" loading="lazy" decoding="async"/>}<span>{item.data.category}</span><strong>{item.data.title}</strong><p>{item.data.description}</p></a>)}</div></section>}
   </article></div>
 </BaseLayout>
