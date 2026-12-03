@@ -1,0 +1,20 @@
+{
+  "appName": "클립노리 (Clipnori)",
+  "appId": "0001013807",
+  "sourcePage": "https://m.onestore.co.kr/v2/ko-kr/app/0001013807",
+  "sourceCheckedAt": "2026-12-03",
+  "appVersion": "0.4.56",
+  "rights": "앱 개발·판매자인 운영자가 권리를 보유하고 사용을 허락한 원스토어 홍보 이미지. 2026-12-03 확인 기록은 lovingublog-lab/auto-seo-blog/APP_CATALOG.md 참고.",
+  "edits": "없음. 원스토어 제공 파일을 원본 바이트와 비율 그대로 보관. 사이트 화면에서만 비율을 유지해 표시.",
+  "review": "앱 UI와 풍경 예시 화면을 확인했으며 개인 신원·타사 캐릭터가 보이지 않음.",
+  "files": [
+    {
+      "file": "clipnori-store-03.png",
+      "sourceUrl": "https://img.onestore.co.kr/thumbnails/img_sac/0_0_A20_40%2Fdata12%2Fandroid%2F202612%2F03%2FSE202611291111003590072536%2F0001013807%2Fko%2Fimg%2Fpreview%2F0001013807_20261203120135.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "c264d856536006ad67053206ab4c0bbdaa561cbd76dae76c51ce19d869c2c862",
+      "alt": "클립노리 동영상·오디오 플레이어에서 백그라운드 재생과 취침 타이머를 제공하는 공식 안내 화면"
+    }
+  ]
+}

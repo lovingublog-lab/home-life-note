@@ -117,3 +117,13 @@ header{border-bottom:1px solid var(--line);background:rgba(255,255,255,.96);posi
 .app-facts div{min-width:0}.app-facts dt{font-size:.78rem;color:var(--muted);font-weight:700}.app-facts dd{margin:4px 0 0;font-size:.94rem;overflow-wrap:anywhere}
 .policy-updated{color:var(--muted)}
 @media(max-width:720px){.intro-grid{grid-template-columns:1fr}.intro-card{padding:22px}.empty-state{padding:24px}.app-facts{grid-template-columns:1fr}}
+
+/* Keep official portrait app images readable and comparison tables within the article. */
+.article .article-hero img{width:100%;height:auto;aspect-ratio:auto;max-height:760px;object-fit:contain}
+.article figure{margin:28px 0}
+.article figure img,.article>p>img{width:100%;height:auto;max-height:760px;object-fit:contain;background:var(--surface-soft,var(--soft,#f7f8fa));border:1px solid var(--line);border-radius:12px}
+.article figcaption{margin-top:10px;color:var(--muted);font-size:.88rem;line-height:1.7}
+.article table{width:100%;border-collapse:collapse;table-layout:fixed;margin:24px 0;font-size:.94rem}
+.article th,.article td{padding:12px;border:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.75;overflow-wrap:anywhere;word-break:normal}
+.article th{background:var(--surface-soft,var(--soft,#f7f8fa));font-weight:700}
+@media(max-width:520px){.article th,.article td{padding:9px 7px;font-size:.86rem}}
