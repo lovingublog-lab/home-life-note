@@ -1,0 +1,42 @@
+{
+  "appName": "스마트 워킹 코치",
+  "storeProductId": "0001014154",
+  "appStoreUrl": "https://m.onestore.co.kr/v2/ko-kr/app/0001014154",
+  "sourceCheckedAt": "2026-12-04",
+  "appVersion": "2.3.4",
+  "rights": {
+    "confirmedAt": "2026-12-04",
+    "basis": "사용자가 이번 글 작성 작업에서 직접 개발·판매하는 앱이며 공식 이미지 사용이 가능하다고 명시적으로 확인함.",
+    "scope": "해당 앱의 원스토어 공식 화면·홍보 이미지를 네 블로그에 사용. 이번 게시에는 무편집 원본만 사용.",
+    "thirdPartyAttribution": "지도 이미지에 포함된 OpenStreetMap 기여자 표시를 원본 그대로 보존.",
+    "exampleData": "홍보 이미지의 수치는 표시 예시이며 실제 사용자 체험이나 성과로 주장하지 않음."
+  },
+  "assets": [
+    {
+      "file": "screenshot-01.png",
+      "sourceUrl": "https://img.onestore.co.kr/thumbnails/img_sac/0_0_A20_40%2Fdata12%2Fandroid%2F202612%2F04%2FSE202611291111003590072536%2F0001014154%2Fko%2Fimg%2Fpreview%2F0001014154_20261204103422.png",
+      "sourcePage": "https://m.onestore.co.kr/v2/ko-kr/app/0001014154",
+      "checkedAt": "2026-12-04",
+      "sha256": "a60e4a6ba7bad9212aadd2b878afebca3597c316413a9b7320e5a5702709a3ac",
+      "contentType": "image/png",
+      "width": 720,
+      "height": 1280,
+      "feature": "홈: 오늘의 걸음·목표 달성·빠른 기록",
+      "edits": "없음. 공식 원본 PNG 바이트를 그대로 저장.",
+      "visuallyInspected": true
+    },
+    {
+      "file": "screenshot-07.png",
+      "sourceUrl": "https://img.onestore.co.kr/thumbnails/img_sac/0_0_A20_40%2Fdata12%2Fandroid%2F202612%2F04%2FSE202611291111003590072536%2F0001014154%2Fko%2Fimg%2Fpreview%2F0001014154_20261204103447.png",
+      "sourcePage": "https://m.onestore.co.kr/v2/ko-kr/app/0001014154",
+      "checkedAt": "2026-12-04",
+      "sha256": "968aeff480279a7ada2972d540c9e043ac0a9e753f31cfe6f95456870fd940d7",
+      "contentType": "image/png",
+      "width": 720,
+      "height": 1280,
+      "feature": "걷기 챌린지·활동 통계",
+      "edits": "없음. 공식 원본 PNG 바이트를 그대로 저장.",
+      "visuallyInspected": true
+    }
+  ]
+}
